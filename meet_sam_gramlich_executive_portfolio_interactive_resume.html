@@ -1,0 +1,1807 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sam Gramlich, MBA | Senior Director, Innovation &amp; Technology Transformation</title>
+  <meta name="description" content="Executive portfolio and interactive initiative history for Sam Gramlich, MBA — Senior Director, Innovation and Technology Transformation in BioPharma &amp; Life Sciences." />
+
+  <!-- Google Fonts: Newsreader (Editorial Serif), Plus Jakarta Sans (UI Headings), Inter (Body), JetBrains Mono (Metrics/Years) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            alabaster: '#FAF9F6',
+            charcoal: '#18181B',
+            slatecopy: '#52525B',
+            hairline: '#E4E4E7',
+            emerald: {
+              deep: '#065F46',
+              hover: '#044734',
+              soft: '#ECFDF5',
+            },
+            cobalt: {
+              slate: '#1E40AF',
+              soft: '#EFF6FF',
+            }
+          },
+          fontFamily: {
+            serif: ['Newsreader', 'Georgia', 'serif'],
+            heading: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          boxShadow: {
+            editorial: '0 1px 3px rgba(24, 24, 27, 0.04), 0 4px 16px rgba(24, 24, 27, 0.03)',
+            editorialHover: '0 8px 24px -4px rgba(24, 24, 27, 0.08)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Chart.js v4.4.x via CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+
+  <style>
+    body {
+      background-color: #FAF9F6;
+      color: #18181B;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Subtle custom scrollbar for horizontal filter pills on mobile */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Smooth chart container heights */
+    .chart-box {
+      position: relative;
+      width: 100%;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-alabaster text-charcoal selection:bg-emerald-deep selection:text-white">
+
+  <!-- ===================================================================== -->
+  <!-- STICKY EDITORIAL HEADER                                               -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-50 bg-alabaster/95 backdrop-blur-md border-b border-hairline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-18 py-3.5">
+
+        <!-- Monogram & Name -->
+        <a href="#overview" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-9 h-9 rounded-lg bg-charcoal text-alabaster font-serif font-semibold text-base flex items-center justify-center tracking-tight group-hover:bg-emerald-deep transition-colors">
+            SG
+          </div>
+          <div class="leading-tight">
+            <span class="block font-heading font-bold text-base text-charcoal tracking-tight">Sam Gramlich, MBA</span>
+            <span class="hidden sm:block font-mono text-[10px] uppercase tracking-[0.14em] text-slatecopy">BioPharma Innovation &amp; Tech</span>
+          </div>
+        </a>
+
+        <!-- Desktop Anchor Navigation -->
+        <nav class="hidden lg:flex items-center gap-7" aria-label="Primary Navigation">
+          <a href="#overview" class="text-sm font-medium text-slatecopy hover:text-charcoal transition-colors">Overview</a>
+          <a href="#portfolio" class="text-sm font-medium text-slatecopy hover:text-charcoal transition-colors">Interactive Portfolio</a>
+          <a href="#experience" class="text-sm font-medium text-slatecopy hover:text-charcoal transition-colors">Experience</a>
+          <a href="#capabilities" class="text-sm font-medium text-slatecopy hover:text-charcoal transition-colors">Capabilities</a>
+          <a href="#contact" class="text-sm font-medium text-slatecopy hover:text-charcoal transition-colors">Contact</a>
+        </nav>
+
+        <!-- Primary CTA + Mobile Menu Toggle -->
+        <div class="flex items-center gap-3">
+          <a href="Sam_Gramlich_Resume.pdf" download class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg text-xs sm:text-sm font-semibold text-white bg-emerald-deep hover:bg-emerald-hover shadow-sm transition-all duration-200 hover:-translate-y-0.5">
+            <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3" />
+            </svg>
+            <span>Download PDF Resume</span>
+          </a>
+
+          <button id="mobile-menu-btn" type="button" class="lg:hidden inline-flex items-center justify-center p-2 rounded-lg text-charcoal hover:bg-white border border-transparent hover:border-hairline focus:outline-none focus:ring-2 focus:ring-emerald-deep" aria-label="Toggle Menu" aria-expanded="false">
+            <svg id="icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="lg:hidden hidden border-t border-hairline bg-white">
+      <div class="px-4 py-3 space-y-1">
+        <a href="#overview" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slatecopy hover:bg-alabaster hover:text-charcoal">Overview</a>
+        <a href="#portfolio" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slatecopy hover:bg-alabaster hover:text-charcoal">Interactive Portfolio</a>
+        <a href="#experience" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slatecopy hover:bg-alabaster hover:text-charcoal">Experience</a>
+        <a href="#capabilities" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slatecopy hover:bg-alabaster hover:text-charcoal">Capabilities</a>
+        <a href="#contact" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slatecopy hover:bg-alabaster hover:text-charcoal">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-grow">
+
+    <!-- =================================================================== -->
+    <!-- HERO SECTION                                                        -->
+    <!-- =================================================================== -->
+    <section id="overview" class="border-b border-hairline bg-alabaster">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-16 sm:pt-20 sm:pb-24">
+        <div class="max-w-4xl">
+          <!-- Eyebrow Badge -->
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white border border-hairline shadow-sm mb-6">
+            <span class="w-2 h-2 rounded-full bg-emerald-deep"></span>
+            <span class="font-mono text-[11px] font-medium uppercase tracking-[0.14em] text-charcoal">Seattle, WA &bull; Open to Executive Leadership Roles</span>
+          </div>
+
+          <!-- Editorial Headline -->
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-semibold text-charcoal tracking-tight leading-[1.08]">
+            Sam Gramlich, MBA
+          </h1>
+          <p class="mt-3 font-heading text-xl sm:text-2xl font-bold text-emerald-deep tracking-tight">
+            Senior Director, Innovation &amp; Technology Transformation
+          </p>
+
+          <!-- Executive Pitch -->
+          <p class="mt-6 text-base sm:text-lg text-slatecopy leading-relaxed max-w-3xl">
+            20+ years turning complex BioPharma clinical, R&amp;D, and enterprise AI ambitions into governed, validated reality. From $100M+ enterprise AI portfolios to global oncology launches&mdash;bridging C-suite strategy with dogged technical execution.
+          </p>
+
+          <!-- Quick Action Buttons -->
+          <div class="mt-8 flex flex-col sm:flex-row gap-3.5">
+            <a href="#portfolio" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl text-sm font-semibold text-white bg-charcoal hover:bg-emerald-deep shadow-sm transition-all duration-200 hover:-translate-y-0.5">
+              <span>Explore 61 Initiatives</span>
+              <span aria-hidden="true">&darr;</span>
+            </a>
+            <a href="Sam_Gramlich_Resume.pdf" download class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl text-sm font-semibold text-charcoal bg-white border border-hairline hover:border-charcoal shadow-sm transition-all duration-200">
+              <svg class="w-4 h-4 text-emerald-deep" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3" />
+              </svg>
+              <span>Download PDF Resume</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Executive KPI Strip (4 Cards) -->
+        <div class="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="bg-white rounded-2xl p-6 border border-hairline shadow-editorial">
+            <div class="font-mono text-3xl sm:text-4xl font-semibold text-emerald-deep tracking-tight">61</div>
+            <div class="mt-2 font-heading text-sm font-bold text-charcoal">High-Involvement Initiatives</div>
+            <div class="mt-1 font-mono text-xs text-slatecopy">2005&ndash;2025 Verified Track Record</div>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 border border-hairline shadow-editorial">
+            <div class="font-mono text-3xl sm:text-4xl font-semibold text-emerald-deep tracking-tight">$100M+</div>
+            <div class="mt-2 font-heading text-sm font-bold text-charcoal">Enterprise AI Portfolio Scale</div>
+            <div class="mt-1 font-mono text-xs text-slatecopy">110+ Projects &bull; CEO/CIO Visibility</div>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 border border-hairline shadow-editorial">
+            <div class="font-mono text-3xl sm:text-4xl font-semibold text-cobalt-slate tracking-tight">12 Wks</div>
+            <div class="mt-2 font-heading text-sm font-bold text-charcoal">Faster Clinical Study Startup</div>
+            <div class="mt-1 font-mono text-xs text-slatecopy">FPS Acceleration &bull; $500K+/Protocol Saved</div>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 border border-hairline shadow-editorial">
+            <div class="font-mono text-3xl sm:text-4xl font-semibold text-charcoal tracking-tight">20+ Yrs</div>
+            <div class="mt-2 font-heading text-sm font-bold text-charcoal">BioPharma &amp; Regulated Tech</div>
+            <div class="mt-1 font-mono text-xs text-slatecopy">Pfizer, Seagen, AbbVie/Allergan, J&amp;J</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SECTION 1: INTERACTIVE INITIATIVE ANALYTICS DASHBOARD               -->
+    <!-- =================================================================== -->
+    <section id="portfolio" class="py-16 sm:py-24 border-b border-hairline">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Section Header -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div>
+            <span class="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-emerald-deep">Interactive Portfolio Analytics</span>
+            <h2 class="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-charcoal tracking-tight">
+              20 Years of Delivery, Quantified
+            </h2>
+            <p class="mt-2 text-sm sm:text-base text-slatecopy max-w-2xl">
+              Filter by sponsor, functional umbrella, capability, or keyword. All three visualizations and the initiative explorer update in real time.
+            </p>
+          </div>
+          <div class="flex items-center gap-3">
+            <span id="live-count-badge" class="font-mono text-xs font-semibold px-3.5 py-2 rounded-lg bg-white border border-hairline text-charcoal shadow-sm">
+              Showing 61 of 61 initiatives
+            </span>
+            <button id="reset-filters-btn" type="button" class="px-3.5 py-2 rounded-lg text-xs font-semibold text-slatecopy hover:text-charcoal bg-white border border-hairline hover:border-charcoal transition-colors">
+              Reset Filters
+            </button>
+          </div>
+        </div>
+
+        <!-- Interactive Filter Bar -->
+        <div class="bg-white rounded-2xl p-5 sm:p-6 border border-hairline shadow-editorial mb-8">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <!-- Filter by Sponsor -->
+            <div>
+              <label for="filter-sponsor" class="block font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-slatecopy mb-2">Sponsor / Organization</label>
+              <select id="filter-sponsor" class="w-full px-3.5 py-2.5 rounded-xl border border-hairline bg-alabaster text-sm font-medium text-charcoal focus:outline-none focus:ring-2 focus:ring-emerald-deep">
+                <option value="All">All Sponsors (61)</option>
+                <option value="Pfizer">Pfizer</option>
+                <option value="Seagen / Pfizer">Seagen / Pfizer</option>
+                <option value="Seagen">Seagen</option>
+                <option value="Allergan">Allergan (AbbVie)</option>
+                <option value="Other">Other (J&amp;J, Cardinal Health, Puma)</option>
+              </select>
+            </div>
+
+            <!-- Filter by Functional Umbrella -->
+            <div>
+              <label for="filter-umbrella" class="block font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-slatecopy mb-2">Functional Umbrella</label>
+              <select id="filter-umbrella" class="w-full px-3.5 py-2.5 rounded-xl border border-hairline bg-alabaster text-sm font-medium text-charcoal focus:outline-none focus:ring-2 focus:ring-emerald-deep">
+                <option value="All">All Functional Umbrellas</option>
+                <option value="Clinical Technology">Clinical Technology</option>
+                <option value="Enterprise">Enterprise</option>
+                <option value="Strategy">Strategy</option>
+                <option value="Finance">Finance</option>
+                <option value="Supply Chain">Supply Chain</option>
+                <option value="Medical Device Technology">Medical Device Technology</option>
+                <option value="IT">IT</option>
+                <option value="Operations">Operations</option>
+                <option value="Commercial">Commercial</option>
+              </select>
+            </div>
+
+            <!-- Filter by Capability -->
+            <div>
+              <label for="filter-capability" class="block font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-slatecopy mb-2">Leadership Capability</label>
+              <select id="filter-capability" class="w-full px-3.5 py-2.5 rounded-xl border border-hairline bg-alabaster text-sm font-medium text-charcoal focus:outline-none focus:ring-2 focus:ring-emerald-deep">
+                <option value="All">All Capabilities</option>
+                <option value="Portfolio">Portfolio</option>
+                <option value="Program">Program</option>
+                <option value="Project">Project</option>
+                <option value="Validation">Validation (GxP)</option>
+                <option value="Strategy">Strategy</option>
+                <option value="Management">Management</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 Dynamic Chart.js Visualizations -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-14">
+
+          <!-- Chart 1: Career Timeline (Full Width Top) -->
+          <div class="lg:col-span-12 bg-white rounded-2xl p-6 border border-hairline shadow-editorial">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+              <div>
+                <h3 class="font-heading text-base font-bold text-charcoal">Initiatives by Career Timeline (2005&ndash;2025)</h3>
+                <p class="text-xs text-slatecopy">Active concurrent initiatives per calendar year based on current filters</p>
+              </div>
+              <span class="font-mono text-[11px] text-emerald-deep bg-emerald-soft px-2.5 py-1 rounded-md self-start sm:self-center">20-Year Span</span>
+            </div>
+            <div class="chart-box h-64 sm:h-72">
+              <canvas id="timelineChart"></canvas>
+            </div>
+          </div>
+
+          <!-- Chart 2: Domain & Functional Footprint -->
+          <div class="lg:col-span-7 bg-white rounded-2xl p-6 border border-hairline shadow-editorial">
+            <div class="mb-4">
+              <h3 class="font-heading text-base font-bold text-charcoal">Domain &amp; Functional Footprint</h3>
+              <p class="text-xs text-slatecopy">Initiative distribution across business and technical umbrellas</p>
+            </div>
+            <div class="chart-box h-72 sm:h-80">
+              <canvas id="umbrellaChart"></canvas>
+            </div>
+          </div>
+
+          <!-- Chart 3: Leadership & Delivery Capabilities -->
+          <div class="lg:col-span-5 bg-white rounded-2xl p-6 border border-hairline shadow-editorial">
+            <div class="mb-4">
+              <h3 class="font-heading text-base font-bold text-charcoal">Leadership &amp; Delivery Capabilities</h3>
+              <p class="text-xs text-slatecopy">Involvement across executive governance and execution disciplines</p>
+            </div>
+            <div class="chart-box h-72 sm:h-80">
+              <canvas id="capabilityChart"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================================================================= -->
+        <!-- SECTION 2: SEARCHABLE PROJECT EXPLORER (ALL 61 INITIATIVES)       -->
+        <!-- ================================================================= -->
+        <div class="pt-4">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+            <div>
+              <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-charcoal">Initiative Explorer</h3>
+              <p class="text-sm text-slatecopy mt-1">Search by title, technology platform, sponsor, or outcome. Budgets are grouped into executive tiers.</p>
+            </div>
+
+            <!-- Search Input -->
+            <div class="relative w-full md:w-96">
+              <svg class="w-4 h-4 text-slatecopy absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
+              </svg>
+              <input id="search-input" type="search" placeholder="Search Veeva, AI, Oracle, M&amp;A, Pfizer..." class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-hairline bg-white text-sm text-charcoal placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-deep shadow-sm" />
+            </div>
+          </div>
+
+          <!-- Initiative Cards Grid -->
+          <div id="initiatives-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+            <!-- Dynamically populated by JavaScript -->
+          </div>
+
+          <!-- Empty State -->
+          <div id="empty-state" class="hidden text-center py-14 bg-white rounded-2xl border border-hairline">
+            <p class="font-heading font-semibold text-charcoal">No initiatives match your current filters.</p>
+            <p class="text-sm text-slatecopy mt-1">Try broadening your search or resetting the filters above.</p>
+          </div>
+
+          <!-- Show All / Show 12 Pagination Toggle -->
+          <div id="pagination-wrap" class="mt-8 text-center">
+            <button id="toggle-show-all-btn" type="button" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold text-charcoal bg-white border border-hairline hover:border-charcoal shadow-sm transition-all">
+              Show All Initiatives
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SECTION 3: EXECUTIVE EXPERIENCE & EDUCATION                         -->
+    <!-- =================================================================== -->
+    <section id="experience" class="py-16 sm:py-24 border-b border-hairline bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-12">
+          <span class="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-emerald-deep">Career Trajectory</span>
+          <h2 class="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-charcoal tracking-tight">
+            Executive Experience &amp; Education
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+          <!-- Editorial Experience Timeline -->
+          <div class="lg:col-span-8 space-y-10">
+
+            <!-- Role 1: Pfizer / Seagen -->
+            <article class="relative pl-7 border-l-2 border-emerald-deep">
+              <span class="absolute -left-[7px] top-1.5 w-3 h-3 rounded-full bg-emerald-deep ring-4 ring-white"></span>
+              <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+                <h3 class="font-heading text-xl font-bold text-charcoal">Director, Client Partner</h3>
+                <span class="font-mono text-xs font-medium text-emerald-deep bg-emerald-soft px-2.5 py-1 rounded-md self-start">Oct 2022 &ndash; Jun 2025</span>
+              </div>
+              <p class="text-sm font-semibold text-cobalt-slate mt-1">PFIZER / SEAGEN (acquired by Pfizer) &bull; Bothell, WA</p>
+              <ul class="mt-4 space-y-2.5 text-sm text-slatecopy leading-relaxed list-disc pl-4 marker:text-emerald-deep">
+                <li><strong>Enterprise AI Portfolio Lead ($100M+):</strong> Scaled Pfizer's Digital AI enterprise program from 11 ad-hoc experiments to a governed BAU portfolio of 110+ active initiatives tied to a $500M+ enterprise value goal with direct CEO/CIO accountability.</li>
+                <li><strong>Medical Affairs Client Partner ($5M&ndash;$25M):</strong> Developed and delivered Medical Affairs digital strategy and AI/data portfolio, including custom IND Avatar and AI Data Warehouse initiatives.</li>
+                <li><strong>Post-Merger Integration &amp; R&amp;D Leadership:</strong> Led Seagen-to-Pfizer enterprise integration workstreams (200+ migrations) on time and on budget; previously led an international team of 20 technical business analysts across 150+ drug development initiatives, launching R&amp;D Discovery and enterprise budget scoring rubrics.</li>
+              </ul>
+            </article>
+
+            <!-- Role 2: Gramlich Consulting -->
+            <article class="relative pl-7 border-l-2 border-hairline">
+              <span class="absolute -left-[7px] top-1.5 w-3 h-3 rounded-full bg-charcoal ring-4 ring-white"></span>
+              <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+                <h3 class="font-heading text-xl font-bold text-charcoal">Founder, Managing Consultant</h3>
+                <span class="font-mono text-xs font-medium text-slatecopy bg-alabaster border border-hairline px-2.5 py-1 rounded-md self-start">Dec 2013 &ndash; Sep 2022</span>
+              </div>
+              <p class="text-sm font-semibold text-cobalt-slate mt-1">GRAMLICH CONSULTING &bull; Seattle, WA</p>
+              <ul class="mt-4 space-y-2.5 text-sm text-slatecopy leading-relaxed list-disc pl-4 marker:text-charcoal">
+                <li>Delivered executive management consulting and portfolio oversight across 25+ Life Sciences initiatives for clients including <strong>AbbVie (Allergan), Seagen, and Avalara</strong>.</li>
+                <li><strong>First Portfolio Manager at Seagen:</strong> Built the enterprise portfolio management office, oversight governance, annual budget rationalization, and guided the $1M&ndash;$5M+ (50+ project) Tukysa international oncology launch portfolio.</li>
+                <li><strong>Clinical Trial Modernization:</strong> Deep domain leadership across CTMS, RTSM, ePRO, eTMF, inspection readiness, CRO oversight, and validated GxP transformations.</li>
+              </ul>
+            </article>
+
+            <!-- Role 3: Portford Solutions Group -->
+            <article class="relative pl-7 border-l-2 border-hairline">
+              <span class="absolute -left-[7px] top-1.5 w-3 h-3 rounded-full bg-charcoal ring-4 ring-white"></span>
+              <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+                <h3 class="font-heading text-xl font-bold text-charcoal">Vice President, Managing Consultant &amp; Sr. Business Consultant</h3>
+                <span class="font-mono text-xs font-medium text-slatecopy bg-alabaster border border-hairline px-2.5 py-1 rounded-md self-start">May 2005 &ndash; Nov 2013</span>
+              </div>
+              <p class="text-sm font-semibold text-cobalt-slate mt-1">PORTFORD SOLUTIONS GROUP &bull; Aliso Viejo, CA</p>
+              <ul class="mt-4 space-y-2.5 text-sm text-slatecopy leading-relaxed list-disc pl-4 marker:text-charcoal">
+                <li>Progressed from Business Consultant to Vice President, managing a <strong>$1M&ndash;$5M annual P&amp;L</strong>, business development, procurement, and a team of 12&ndash;15 consultants and developers.</li>
+                <li><strong>Clinical Startup Acceleration:</strong> Helmed Allergan's core clinical EDC, RTSM, and ePRO initiative&mdash;accelerating First Patient Screened (FPS) by <strong>12 weeks</strong>, cutting repeat vendor costs by <strong>$500K+ per protocol</strong>, and accelerating 30+ study starts in 18 months.</li>
+                <li><strong>Regulated Custom Systems:</strong> Directed full-lifecycle delivery and validation for Johnson &amp; Johnson's Medical Device Tracking System, Allergan's Breast Implant Tracking System, and FDA Sunshine Act / ACA reporting.</li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- Education & Credentials Sidebar -->
+          <div class="lg:col-span-4 space-y-6">
+            <div class="bg-alabaster rounded-2xl p-7 border border-hairline">
+              <h3 class="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-emerald-deep">Education</h3>
+              <div class="mt-5 space-y-5">
+                <div class="pb-5 border-b border-hairline">
+                  <div class="font-heading font-bold text-lg text-charcoal">M.B.A.</div>
+                  <div class="text-sm text-slatecopy mt-0.5">University of California</div>
+                </div>
+                <div>
+                  <div class="font-heading font-bold text-lg text-charcoal">B.A., Physics</div>
+                  <div class="text-sm text-slatecopy mt-0.5">Walla Walla University</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-charcoal text-alabaster rounded-2xl p-7">
+              <h3 class="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-emerald-300">Leadership Style</h3>
+              <p class="mt-3 text-sm text-zinc-300 leading-relaxed">
+                Collaborative, action-biased force-multiplier. Open communication, dry humor when enterprise complexity gets absurd, and a dogged refusal to let high-stakes initiatives stall in committee.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SECTION 4: DOMAIN & TECHNOLOGY FLUENCY                              -->
+    <!-- =================================================================== -->
+    <section id="capabilities" class="py-16 sm:py-24 border-b border-hairline bg-alabaster">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-12">
+          <span class="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-emerald-deep">Technical &amp; Regulatory Depth</span>
+          <h2 class="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-charcoal tracking-tight">
+            Domain &amp; Technology Fluency
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Column 1: Pharma & Clinical Systems -->
+          <div class="bg-white rounded-2xl p-7 border border-hairline shadow-editorial">
+            <div class="w-10 h-10 rounded-xl bg-emerald-soft text-emerald-deep flex items-center justify-center mb-5">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 01-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 014.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3M14.25 3.104c.251.023.501.05.75.082M19.8 15.3l-1.57.393A9.065 9.065 0 0112 15a9.065 9.065 0 00-6.23-.693L5 14.5m14.8.8l1.402 1.402c1.232 1.232.65 3.318-1.067 3.611A48.309 48.309 0 0112 21c-2.773 0-5.491-.235-8.135-.687-1.718-.293-2.3-2.379-1.067-3.61L5 14.5" />
+              </svg>
+            </div>
+            <h3 class="font-heading text-lg font-bold text-charcoal">Pharma &amp; Clinical Systems</h3>
+            <p class="mt-2 text-xs text-slatecopy leading-relaxed">End-to-end R&amp;D, clinical operations, and regulated validation expertise.</p>
+            <div class="mt-5 flex flex-wrap gap-2">
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-alabaster border border-hairline text-charcoal">CTMS</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-alabaster border border-hairline text-charcoal">EDC</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-alabaster border border-hairline text-charcoal">RTSM / IRT</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-alabaster border border-hairline text-charcoal">ePRO</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-alabaster border border-hairline text-charcoal">RIM &amp; QMS</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-alabaster border border-hairline text-charcoal">Medidata</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-alabaster border border-hairline text-charcoal">Veeva Vault</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-alabaster border border-hairline text-charcoal">Suvoda</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-alabaster border border-hairline text-charcoal">4G Clinical</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-emerald-soft text-emerald-deep border border-emerald-deep/15">GxP / 21 CFR Part 11 / CSV</span>
+            </div>
+          </div>
+
+          <!-- Column 2: Enterprise & Data Platforms -->
+          <div class="bg-white rounded-2xl p-7 border border-hairline shadow-editorial">
+            <div class="w-10 h-10 rounded-xl bg-cobalt-soft text-cobalt-slate flex items-center justify-center mb-5">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M20.25 6.375c0 2.278-3.694 4.125-8.25 4.125S3.75 8.653 3.75 6.375m16.5 0c0-2.278-3.694-4.125-8.25-4.125S3.75 4.097 3.75 6.375m16.5 0v11.25c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125V6.375m16.5 0v3.75m-16.5-3.75v3.75m16.5 0v3.75C20.25 16.153 16.556 18 12 18s-8.25-1.847-8.25-4.125v-3.75m16.5 0c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125" />
+              </svg>
+            </div>
+            <h3 class="font-heading text-lg font-bold text-charcoal">Enterprise &amp; Data Platforms</h3>
+            <p class="mt-2 text-xs text-slatecopy leading-relaxed">Core ERP, CRM, enterprise architecture, and portfolio management ecosystems.</p>
+            <div class="mt-5 flex flex-wrap gap-2">
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-alabaster border border-hairline text-charcoal">SAP</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-alabaster border border-hairline text-charcoal">Oracle</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-alabaster border border-hairline text-charcoal">Salesforce</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-alabaster border border-hairline text-charcoal">Workday</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-alabaster border border-hairline text-charcoal">Snowflake</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-alabaster border border-hairline text-charcoal">PowerBI</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-alabaster border border-hairline text-charcoal">ServiceNow</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-alabaster border border-hairline text-charcoal">LeanIX</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-alabaster border border-hairline text-charcoal">Smartsheet</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-alabaster border border-hairline text-charcoal">Aha!</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-alabaster border border-hairline text-charcoal">Miro</span>
+            </div>
+          </div>
+
+          <!-- Column 3: Enterprise AI & Governance -->
+          <div class="bg-white rounded-2xl p-7 border border-hairline shadow-editorial">
+            <div class="w-10 h-10 rounded-xl bg-zinc-100 text-charcoal flex items-center justify-center mb-5">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 3v1.5M4.5 8.25H3m18 0h-1.5M4.5 12H3m18 0h-1.5m-15 3.75H3m18 0h-1.5M8.25 19.5V21M12 3v1.5m0 15V21m3.75-18v1.5m0 15V21m-9-1.5h10.5a2.25 2.25 0 002.25-2.25V6.75a2.25 2.25 0 00-2.25-2.25H6.75A2.25 2.25 0 004.5 6.75v10.5a2.25 2.25 0 002.25 2.25z" />
+              </svg>
+            </div>
+            <h3 class="font-heading text-lg font-bold text-charcoal">Enterprise AI &amp; Governance</h3>
+            <p class="mt-2 text-xs text-slatecopy leading-relaxed">Moving AI from isolated demos to compliant, ROI-governed enterprise value.</p>
+            <div class="mt-5 flex flex-wrap gap-2">
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-alabaster border border-hairline text-charcoal">Anthropic</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-alabaster border border-hairline text-charcoal">Gemini</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-alabaster border border-hairline text-charcoal">Copilot</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-alabaster border border-hairline text-charcoal">Custom Avatars</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-emerald-soft text-emerald-deep border border-emerald-deep/15">AI Portfolio Governance</span>
+              <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-cobalt-soft text-cobalt-slate border border-cobalt-slate/15">Fund / Don't-Fund Rubrics</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SECTION 5: EXECUTIVE CONTACT & FOOTER                               -->
+    <!-- =================================================================== -->
+    <section id="contact" class="py-16 sm:py-20 bg-charcoal text-alabaster">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-zinc-900/80 border border-zinc-800 rounded-2xl p-8 sm:p-12 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+          <div class="max-w-xl">
+            <span class="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-emerald-400">Let's Connect</span>
+            <h2 class="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-white">Sam Gramlich, MBA</h2>
+            <p class="mt-2 text-sm sm:text-base text-zinc-400 leading-relaxed">
+              Based in Seattle, WA. Open to Senior Director and VP opportunities in Innovation, Enterprise AI, and BioPharma Technology Transformation.
+            </p>
+            <div class="mt-6 flex flex-wrap gap-x-6 gap-y-3 text-sm">
+              <a href="mailto:samgramlich@gmail.com" class="text-emerald-400 hover:text-white transition-colors font-medium">samgramlich@gmail.com</a>
+              <a href="tel:9497328139" class="text-zinc-300 hover:text-white transition-colors font-mono">(949) 732-8139</a>
+              <a href="https://www.linkedin.com/in/samgramlich" target="_blank" rel="noopener noreferrer" class="text-zinc-300 hover:text-white transition-colors">linkedin.com/in/samgramlich</a>
+            </div>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-3.5">
+            <a href="Sam_Gramlich_Resume.pdf" download class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl text-sm font-semibold text-white bg-emerald-deep hover:bg-emerald-hover transition-colors">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3" />
+              </svg>
+              <span>Download PDF Resume</span>
+            </a>
+            <a href="mailto:samgramlich@gmail.com" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl text-sm font-semibold text-white border border-zinc-700 hover:bg-zinc-800 transition-colors">
+              Email Sam Directly
+            </a>
+          </div>
+        </div>
+
+        <!-- Outside Interests & Copyright -->
+        <div class="mt-10 pt-6 border-t border-zinc-800 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 text-xs text-zinc-400">
+          <p>
+            <span class="text-zinc-300 font-medium">Outside the office:</span> Mountain biking, long-distance backpacking, 4x4 PNW trails, woodworking, circuits &amp; AI gadgets, and sci-fi.
+          </p>
+          <p class="font-mono flex-shrink-0">&copy; 2026 Sam Gramlich &bull; meetsamgramlich.com</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- EMBEDDED DATA (ALL 61 INITIATIVES) & INTERACTIVE CHART.JS ENGINE      -->
+  <!-- ===================================================================== -->
+  <script>
+    (function () {
+      /**
+       * Complete 61-Initiative Dataset (2005–2025)
+       * Budget figures are grouped into executive tiers for confidentiality.
+       */
+      const INITIATIVES = [
+        // --- PFIZER (6) ---
+        {
+          id: 1,
+          name: 'Client Partner Medical Affairs',
+          sponsor: 'Pfizer',
+          sponsorGroup: 'Pfizer',
+          start: 2024,
+          end: 2025,
+          umbrella: 'Enterprise',
+          role: 'Director, Client Partner',
+          budget: '$5M–$25M Portfolio',
+          tech: ['Enterprise AI', 'Digital Strategy'],
+          capabilities: ['Strategy', 'Portfolio', 'Management'],
+          desc: 'Developed and delivered Medical Affairs digital strategy and multi-initiative technology portfolio as executive Client Partner.'
+        },
+        {
+          id: 2,
+          name: 'Enterprise AI Initiative Management Office',
+          sponsor: 'Pfizer',
+          sponsorGroup: 'Pfizer',
+          start: 2024,
+          end: 2025,
+          umbrella: 'Strategy',
+          role: 'AI Portfolio Lead',
+          budget: '$100M+ Portfolio',
+          tech: ['Anthropic', 'Gemini', 'Copilot', 'Custom AI'],
+          capabilities: ['Strategy', 'Portfolio', 'Program', 'Management'],
+          desc: 'Scaled strategic AI portfolio from 11 experiments to 110+ governed BAU initiatives aligned to a $500M+ enterprise value goal under CEO/CIO ownership.'
+        },
+        {
+          id: 3,
+          name: 'M&A Portfolio Office',
+          sponsor: 'Pfizer',
+          sponsorGroup: 'Pfizer',
+          start: 2024,
+          end: 2024,
+          umbrella: 'Enterprise',
+          role: 'Integration Portfolio Lead',
+          budget: null,
+          tech: ['Smartsheet', 'Portfolio Governance'],
+          capabilities: ['Portfolio', 'Program', 'Management'],
+          desc: 'Directed enterprise post-merger integration tracking office managing 1,400+ cross-functional workstream rows on time and on budget.'
+        },
+        {
+          id: 4,
+          name: 'M&A Portfolio - Digital Enterprise Migration',
+          sponsor: 'Pfizer',
+          sponsorGroup: 'Pfizer',
+          start: 2024,
+          end: 2024,
+          umbrella: 'IT',
+          role: 'Migration Program Lead',
+          budget: null,
+          tech: ['Enterprise IT', 'Cloud Migration'],
+          capabilities: ['Portfolio', 'Program', 'Project', 'Validation'],
+          desc: 'Orchestrated 200+ digital enterprise system and application migrations during the Seagen-to-Pfizer acquisition integration.'
+        },
+        {
+          id: 5,
+          name: 'Medical Affairs Product IND Avatar',
+          sponsor: 'Pfizer',
+          sponsorGroup: 'Pfizer',
+          start: 2024,
+          end: 2025,
+          umbrella: 'Clinical Technology',
+          role: 'Client Partner / Product Lead',
+          budget: '$1M–$5M Initiative',
+          tech: ['Custom AI Avatar', 'LLM'],
+          capabilities: ['Strategy', 'Program', 'Project', 'Validation'],
+          desc: 'Guided strategy, evaluation rubric, and delivery of an AI-powered Medical Affairs IND avatar solution in a regulated environment.'
+        },
+        {
+          id: 6,
+          name: 'Medical Affairs AI Data Warehouse',
+          sponsor: 'Pfizer',
+          sponsorGroup: 'Pfizer',
+          start: 2024,
+          end: 2025,
+          umbrella: 'Enterprise',
+          role: 'Client Partner',
+          budget: '$1M–$5M Initiative',
+          tech: ['Snowflake', 'AI Data Pipeline'],
+          capabilities: ['Strategy', 'Program', 'Project'],
+          desc: 'Delivered foundational AI-ready data warehouse architecture enabling analytics and generative AI use cases across Medical Affairs.'
+        },
+
+        // --- SEAGEN / PFIZER (5) ---
+        {
+          id: 7,
+          name: 'R&D Discovery Intake Process',
+          sponsor: 'Seagen / Pfizer',
+          sponsorGroup: 'Seagen / Pfizer',
+          start: 2022,
+          end: 2024,
+          umbrella: 'Strategy',
+          role: 'Director, Client Partner',
+          budget: null,
+          tech: ['Miro', 'Human-Centered Design'],
+          capabilities: ['Strategy', 'Portfolio', 'Management'],
+          desc: 'Launched enterprise R&D Discovery process and 18-month lookahead artifacts to baseline new initiatives for strategic fit prior to funding.'
+        },
+        {
+          id: 8,
+          name: 'Team Coordination & Portfolio Tool',
+          sponsor: 'Seagen / Pfizer',
+          sponsorGroup: 'Seagen / Pfizer',
+          start: 2021,
+          end: 2024,
+          umbrella: 'Operations',
+          role: 'Portfolio Lead',
+          budget: null,
+          tech: ['Smartsheet'],
+          capabilities: ['Portfolio', 'Project', 'Management'],
+          desc: 'Built centralized portfolio tracking for 150+ active R&D initiatives, eliminating manual status overhead and saving 40+ hours per week.'
+        },
+        {
+          id: 9,
+          name: 'R&D Innovation Ideation',
+          sponsor: 'Seagen / Pfizer',
+          sponsorGroup: 'Seagen / Pfizer',
+          start: 2022,
+          end: 2024,
+          umbrella: 'Strategy',
+          role: 'Innovation Lead',
+          budget: null,
+          tech: ['Aha!', 'Mind Map'],
+          capabilities: ['Strategy', 'Portfolio', 'Management'],
+          desc: 'Established structured innovation ideation pipeline to capture, score, and advance high-value R&D technology concepts.'
+        },
+        {
+          id: 10,
+          name: 'Enterprise Architecture Process & Systems Dependency Mapping',
+          sponsor: 'Seagen / Pfizer',
+          sponsorGroup: 'Seagen / Pfizer',
+          start: 2021,
+          end: 2023,
+          umbrella: 'Enterprise',
+          role: 'Architecture Program Lead',
+          budget: null,
+          tech: ['LeanIX'],
+          capabilities: ['Strategy', 'Portfolio', 'Program'],
+          desc: 'Mapped multi-dimensional dependencies across R&D processes, systems, and external partners to guide modernization and M&A readiness.'
+        },
+        {
+          id: 11,
+          name: 'Annual Budget Scoring & Rationalization',
+          sponsor: 'Seagen / Pfizer',
+          sponsorGroup: 'Seagen / Pfizer',
+          start: 2020,
+          end: 2024,
+          umbrella: 'Finance',
+          role: 'Portfolio Manager',
+          budget: null,
+          tech: ['Aha!'],
+          capabilities: ['Strategy', 'Portfolio', 'Management'],
+          desc: 'Implemented enterprise-wide annual budget scoring rubric aligning capital allocation directly to strategic portfolio priorities.'
+        },
+
+        // --- SEAGEN (21) ---
+        {
+          id: 12,
+          name: 'ERP Replacement',
+          sponsor: 'Seagen',
+          sponsorGroup: 'Seagen',
+          start: 2021,
+          end: 2023,
+          umbrella: 'Finance',
+          role: 'Client Partner / Portfolio Lead',
+          budget: null,
+          tech: ['Oracle ERP'],
+          capabilities: ['Portfolio', 'Program', 'Validation'],
+          desc: 'Provided portfolio oversight and business alignment for enterprise ERP modernization supporting global commercial growth.'
+        },
+        {
+          id: 13,
+          name: 'Client Partner Enterprise IT Initiatives',
+          sponsor: 'Seagen',
+          sponsorGroup: 'Seagen',
+          start: 2021,
+          end: 2023,
+          umbrella: 'IT',
+          role: 'Director, Client Partner',
+          budget: null,
+          tech: ['Enterprise IT', 'ServiceNow'],
+          capabilities: ['Strategy', 'Portfolio', 'Management'],
+          desc: 'Led international team of 20 technical business analysts delivering across Seagen’s 150+ initiative enterprise drug development portfolio.'
+        },
+        {
+          id: 14,
+          name: 'Medical Affairs Convention Publication Process',
+          sponsor: 'Seagen',
+          sponsorGroup: 'Seagen',
+          start: 2022,
+          end: 2023,
+          umbrella: 'Commercial',
+          role: 'Process Lead',
+          budget: null,
+          tech: ['Miro'],
+          capabilities: ['Project', 'Strategy'],
+          desc: 'Redesigned end-to-end Medical Affairs scientific convention and publication workflow to improve cross-functional velocity.'
+        },
+        {
+          id: 15,
+          name: 'Tukysa International Oncology Product Launch',
+          sponsor: 'Seagen',
+          sponsorGroup: 'Seagen',
+          start: 2019,
+          end: 2021,
+          umbrella: 'Commercial',
+          role: 'Strategic R&D IT Portfolio Lead',
+          budget: '$1M–$5M Initiative',
+          tech: ['Salesforce', 'ServiceNow', 'Oracle', 'Veeva', 'Model N'],
+          capabilities: ['Strategy', 'Portfolio', 'Program', 'Validation', 'Management'],
+          desc: 'Guided 50+ initiative cross-functional IT and business portfolio enabling Seagen’s first international oncology product launch.'
+        },
+        {
+          id: 16,
+          name: 'ACA Compliance Reporting',
+          sponsor: 'Seagen',
+          sponsorGroup: 'Seagen',
+          start: 2020,
+          end: 2021,
+          umbrella: 'Finance',
+          role: 'Program Lead',
+          budget: null,
+          tech: ['Compliance Reporting'],
+          capabilities: ['Project', 'Validation'],
+          desc: 'Delivered compliant Affordable Care Act and Sunshine Act aggregate spend tracking and regulatory reporting workflows.'
+        },
+        {
+          id: 17,
+          name: 'Joint-Market Commercial Launches',
+          sponsor: 'Seagen',
+          sponsorGroup: 'Seagen',
+          start: 2020,
+          end: 2022,
+          umbrella: 'Commercial',
+          role: 'Portfolio Lead',
+          budget: null,
+          tech: ['CRM', 'Commercial IT'],
+          capabilities: ['Portfolio', 'Program', 'Strategy'],
+          desc: 'Coordinated technology readiness and partner integrations for co-commercialized oncology product launches.'
+        },
+        {
+          id: 18,
+          name: 'Menu Config Multi-IRT Partnership',
+          sponsor: 'Seagen',
+          sponsorGroup: 'Seagen',
+          start: 2019,
+          end: 2021,
+          umbrella: 'Clinical Technology',
+          role: 'Program Manager',
+          budget: null,
+          tech: ['Suvoda', '4G Clinical'],
+          capabilities: ['Strategy', 'Program', 'Validation'],
+          desc: 'Established standardized multi-vendor IRT/RTSM partnership and configurable study menu to accelerate clinical trial setup.'
+        },
+        {
+          id: 19,
+          name: 'IT Client Partner Role Establishment',
+          sponsor: 'Seagen',
+          sponsorGroup: 'Seagen',
+          start: 2019,
+          end: 2022,
+          umbrella: 'IT',
+          role: 'Client Partner',
+          budget: null,
+          tech: ['Operating Model'],
+          capabilities: ['Strategy', 'Management'],
+          desc: 'Defined and operationalized the IT Client Partner operating model bridging business executives and enterprise technology delivery.'
+        },
+        {
+          id: 20,
+          name: 'Client Partner R&D',
+          sponsor: 'Seagen',
+          sponsorGroup: 'Seagen',
+          start: 2019,
+          end: 2022,
+          umbrella: 'Clinical Technology',
+          role: 'Client Partner',
+          budget: null,
+          tech: ['Veeva', 'Medidata'],
+          capabilities: ['Strategy', 'Portfolio', 'Management'],
+          desc: 'Served as primary technology partner to R&D leadership, aligning clinical systems roadmaps with pipeline growth.'
+        },
+        {
+          id: 21,
+          name: 'Client Partner Supply Chain',
+          sponsor: 'Seagen',
+          sponsorGroup: 'Seagen',
+          start: 2019,
+          end: 2021,
+          umbrella: 'Supply Chain',
+          role: 'Client Partner',
+          budget: null,
+          tech: ['Oracle Supply Chain'],
+          capabilities: ['Strategy', 'Portfolio', 'Management'],
+          desc: 'Partnered with Technical Operations and Supply Chain leadership to scale clinical and commercial manufacturing systems.'
+        },
+        {
+          id: 22,
+          name: 'Client Partner Finance',
+          sponsor: 'Seagen',
+          sponsorGroup: 'Seagen',
+          start: 2019,
+          end: 2021,
+          umbrella: 'Finance',
+          role: 'Client Partner',
+          budget: null,
+          tech: ['Oracle', 'Prophix'],
+          capabilities: ['Strategy', 'Portfolio', 'Management'],
+          desc: 'Aligned enterprise financial systems and annual planning roadmaps with rapidly expanding global operations.'
+        },
+        {
+          id: 23,
+          name: 'Safety Event Database Process Rationalization',
+          sponsor: 'Seagen',
+          sponsorGroup: 'Seagen',
+          start: 2018,
+          end: 2020,
+          umbrella: 'Clinical Technology',
+          role: 'Program Lead',
+          budget: null,
+          tech: ['Oracle Argus'],
+          capabilities: ['Program', 'Project', 'Validation'],
+          desc: 'Streamlined pharmacovigilance safety event intake and reporting processes across Argus safety database workflows.'
+        },
+        {
+          id: 24,
+          name: 'Risk Based Monitoring Process',
+          sponsor: 'Seagen',
+          sponsorGroup: 'Seagen',
+          start: 2018,
+          end: 2020,
+          umbrella: 'Clinical Technology',
+          role: 'Program Manager',
+          budget: null,
+          tech: ['Medidata Rave', 'Veeva Vault'],
+          capabilities: ['Program', 'Project', 'Validation'],
+          desc: 'Implemented risk-based clinical trial monitoring framework integrating Medidata Rave EDC with Veeva Vault eTMF.'
+        },
+        {
+          id: 25,
+          name: 'M&A Cascadian Acquisition Integration',
+          sponsor: 'Seagen',
+          sponsorGroup: 'Seagen',
+          start: 2018,
+          end: 2019,
+          umbrella: 'Enterprise',
+          role: 'Integration Lead',
+          budget: null,
+          tech: ['Oracle', 'Medidata'],
+          capabilities: ['Program', 'Project', 'Validation'],
+          desc: 'Led clinical and enterprise IT integration workstreams following Seagen’s acquisition of Cascadian Therapeutics.'
+        },
+        {
+          id: 26,
+          name: 'Supply Chain Issue Management Process',
+          sponsor: 'Seagen',
+          sponsorGroup: 'Seagen',
+          start: 2018,
+          end: 2019,
+          umbrella: 'Supply Chain',
+          role: 'Project Lead',
+          budget: null,
+          tech: ['Oracle'],
+          capabilities: ['Project', 'Validation'],
+          desc: 'Standardized clinical and commercial supply chain deviation and issue management workflows.'
+        },
+        {
+          id: 27,
+          name: 'Enterprise Data Warehouse Solution',
+          sponsor: 'Seagen',
+          sponsorGroup: 'Seagen',
+          start: 2019,
+          end: 2021,
+          umbrella: 'Enterprise',
+          role: 'Program Lead',
+          budget: null,
+          tech: ['Snowflake', 'Databricks'],
+          capabilities: ['Strategy', 'Program', 'Project'],
+          desc: 'Guided enterprise cloud data warehouse adoption on Snowflake and Databricks to unify clinical and business analytics.'
+        },
+        {
+          id: 28,
+          name: 'Study Site Supply Process Rationalization',
+          sponsor: 'Seagen',
+          sponsorGroup: 'Seagen',
+          start: 2018,
+          end: 2019,
+          umbrella: 'Supply Chain',
+          role: 'Project Lead',
+          budget: null,
+          tech: ['Oracle'],
+          capabilities: ['Project', 'Validation'],
+          desc: 'Optimized clinical trial site drug supply forecasting, resupply triggers, and inventory reconciliation.'
+        },
+        {
+          id: 29,
+          name: 'IT Portfolio Manager Beachhead',
+          sponsor: 'Seagen',
+          sponsorGroup: 'Seagen',
+          start: 2017,
+          end: 2020,
+          umbrella: 'Enterprise',
+          role: 'First Portfolio Manager',
+          budget: null,
+          tech: ['Portfolio Governance'],
+          capabilities: ['Strategy', 'Portfolio', 'Management'],
+          desc: 'Established Seagen’s first enterprise IT portfolio management function, governance committee, and executive reporting cadence.'
+        },
+        {
+          id: 30,
+          name: 'Study Management System',
+          sponsor: 'Seagen',
+          sponsorGroup: 'Seagen',
+          start: 2018,
+          end: 2019,
+          umbrella: 'Finance',
+          role: 'Project Manager',
+          budget: null,
+          tech: ['Prophix'],
+          capabilities: ['Project'],
+          desc: 'Deployed clinical study financial forecasting and management tooling integrated with corporate FP&A.'
+        },
+        {
+          id: 31,
+          name: 'Regulatory System Administration',
+          sponsor: 'Seagen',
+          sponsorGroup: 'Seagen',
+          start: 2017,
+          end: 2019,
+          umbrella: 'Clinical Technology',
+          role: 'System Lead',
+          budget: null,
+          tech: ['Veeva Vault RIM'],
+          capabilities: ['Project', 'Validation'],
+          desc: 'Oversaw validated regulatory information management administration and submission readiness processes on Veeva Vault RIM.'
+        },
+        {
+          id: 32,
+          name: 'CCPA / CPRA Ramifications',
+          sponsor: 'Seagen',
+          sponsorGroup: 'Seagen',
+          start: 2019,
+          end: 2020,
+          umbrella: 'Enterprise',
+          role: 'Compliance Lead',
+          budget: null,
+          tech: ['Data Privacy'],
+          capabilities: ['Strategy', 'Project'],
+          desc: 'Assessed enterprise data privacy impacts and operational remediation requirements for California CCPA/CPRA regulations.'
+        },
+
+        // --- ALLERGAN (26) ---
+        {
+          id: 33,
+          name: 'CRO Vendor Manager (PPD)',
+          sponsor: 'Allergan',
+          sponsorGroup: 'Allergan',
+          start: 2015,
+          end: 2017,
+          umbrella: 'Operations',
+          role: 'Vendor Oversight Lead',
+          budget: null,
+          tech: ['CRO Governance'],
+          capabilities: ['Management', 'Program'],
+          desc: 'Managed strategic CRO partnership governance, SLA performance, and escalation resolution with PPD.'
+        },
+        {
+          id: 34,
+          name: 'Lab Quality Oversight',
+          sponsor: 'Allergan',
+          sponsorGroup: 'Allergan',
+          start: 2015,
+          end: 2017,
+          umbrella: 'Clinical Technology',
+          role: 'Quality Program Lead',
+          budget: null,
+          tech: ['GxP Quality'],
+          capabilities: ['Program', 'Validation'],
+          desc: 'Established central laboratory quality oversight metrics and compliance tracking across global clinical studies.'
+        },
+        {
+          id: 35,
+          name: 'ACA Compliance Reporting (Sunshine Act)',
+          sponsor: 'Allergan',
+          sponsorGroup: 'Allergan',
+          start: 2013,
+          end: 2015,
+          umbrella: 'Finance',
+          role: 'Product & Delivery Lead',
+          budget: null,
+          tech: ['Custom Web App'],
+          capabilities: ['Program', 'Project', 'Validation'],
+          desc: 'Full-lifecycle oversight of custom FDA Sunshine Act / ACA aggregate spend tracking and regulatory reporting system.'
+        },
+        {
+          id: 36,
+          name: 'Client Partner Phase IV Regulatory',
+          sponsor: 'Allergan',
+          sponsorGroup: 'Allergan',
+          start: 2014,
+          end: 2016,
+          umbrella: 'Clinical Technology',
+          role: 'Client Partner',
+          budget: null,
+          tech: ['Regulatory Systems'],
+          capabilities: ['Strategy', 'Management'],
+          desc: 'Advised Phase IV post-marketing regulatory teams on compliant technology roadmaps and system validation.'
+        },
+        {
+          id: 37,
+          name: 'TransCelerate Representative',
+          sponsor: 'Allergan',
+          sponsorGroup: 'Allergan',
+          start: 2014,
+          end: 2016,
+          umbrella: 'Strategy',
+          role: 'Industry Representative',
+          budget: null,
+          tech: ['Industry Standards'],
+          capabilities: ['Strategy'],
+          desc: 'Represented Allergan within TransCelerate BioPharma consortium initiatives advancing shared clinical trial standards.'
+        },
+        {
+          id: 38,
+          name: 'Client Partner Compliance',
+          sponsor: 'Allergan',
+          sponsorGroup: 'Allergan',
+          start: 2014,
+          end: 2016,
+          umbrella: 'Enterprise',
+          role: 'Client Partner',
+          budget: null,
+          tech: ['GxP / 21 CFR Part 11'],
+          capabilities: ['Strategy', 'Validation', 'Management'],
+          desc: 'Partnered with Quality & Compliance leadership to align IT validation practices with FDA and ICH expectations.'
+        },
+        {
+          id: 39,
+          name: 'Informatica R&D Dashboard',
+          sponsor: 'Allergan',
+          sponsorGroup: 'Allergan',
+          start: 2013,
+          end: 2015,
+          umbrella: 'Clinical Technology',
+          role: 'Project Lead',
+          budget: null,
+          tech: ['Informatica', 'BI Analytics'],
+          capabilities: ['Project', 'Validation'],
+          desc: 'Delivered consolidated R&D operational KPI dashboard integrating clinical trial status and milestone data.'
+        },
+        {
+          id: 40,
+          name: 'Safety Events Phase IV',
+          sponsor: 'Allergan',
+          sponsorGroup: 'Allergan',
+          start: 2013,
+          end: 2015,
+          umbrella: 'Clinical Technology',
+          role: 'Project Manager',
+          budget: null,
+          tech: ['Oracle Argus'],
+          capabilities: ['Project', 'Validation'],
+          desc: 'Modernized Phase IV post-marketing adverse event capture and Argus pharmacovigilance integration.'
+        },
+        {
+          id: 41,
+          name: 'DMS Migration (Documentum)',
+          sponsor: 'Allergan',
+          sponsorGroup: 'Allergan',
+          start: 2012,
+          end: 2014,
+          umbrella: 'Enterprise',
+          role: 'Migration Lead',
+          budget: null,
+          tech: ['Documentum'],
+          capabilities: ['Program', 'Project', 'Validation'],
+          desc: 'Executed validated enterprise document management system migration preserving 21 CFR Part 11 audit trails.'
+        },
+        {
+          id: 42,
+          name: 'R&D Process Mapping Exercise',
+          sponsor: 'Allergan',
+          sponsorGroup: 'Allergan',
+          start: 2012,
+          end: 2013,
+          umbrella: 'Operations',
+          role: 'Lead Business Consultant',
+          budget: null,
+          tech: ['ProVision'],
+          capabilities: ['Strategy', 'Project'],
+          desc: 'Documented end-to-end R&D clinical value chain processes to identify bottlenecks and automation opportunities.'
+        },
+        {
+          id: 43,
+          name: 'Breast Implant Tracking System',
+          sponsor: 'Allergan',
+          sponsorGroup: 'Allergan',
+          start: 2011,
+          end: 2013,
+          umbrella: 'Medical Device Technology',
+          role: 'Program Manager',
+          budget: null,
+          tech: ['Custom Codebase', 'CSV'],
+          capabilities: ['Program', 'Project', 'Validation'],
+          desc: 'Transitioned FDA-mandated breast implant device tracking system to a new custom codebase with full validation.'
+        },
+        {
+          id: 44,
+          name: 'R&D Study Management Tool',
+          sponsor: 'Allergan',
+          sponsorGroup: 'Allergan',
+          start: 2011,
+          end: 2013,
+          umbrella: 'Clinical Technology',
+          role: 'Product Manager',
+          budget: null,
+          tech: ['CTMS'],
+          capabilities: ['Project', 'Validation'],
+          desc: 'Managed requirements and rollout of clinical study tracking and operational reporting tools.'
+        },
+        {
+          id: 45,
+          name: 'Clinical Supply Process Rationalization',
+          sponsor: 'Allergan',
+          sponsorGroup: 'Allergan',
+          start: 2011,
+          end: 2013,
+          umbrella: 'Supply Chain',
+          role: 'Program Manager',
+          budget: null,
+          tech: ['Clinical Supply Ops'],
+          capabilities: ['Strategy', 'Program', 'Validation'],
+          desc: 'Managed complete Clinical Supply Operations process modernization improving trial drug availability and accountability.'
+        },
+        {
+          id: 46,
+          name: 'CTMS International Payment Processing',
+          sponsor: 'Allergan',
+          sponsorGroup: 'Allergan',
+          start: 2010,
+          end: 2012,
+          umbrella: 'Finance',
+          role: 'Project Lead',
+          budget: null,
+          tech: ['Perceptive CTMS', 'SAP'],
+          capabilities: ['Project', 'Validation'],
+          desc: 'Integrated Perceptive CTMS investigator site payment workflows with global SAP financial processing.'
+        },
+        {
+          id: 47,
+          name: 'Risk Based Monitoring Documentation Process',
+          sponsor: 'Allergan',
+          sponsorGroup: 'Allergan',
+          start: 2012,
+          end: 2014,
+          umbrella: 'Clinical Technology',
+          role: 'Lead Consultant',
+          budget: null,
+          tech: ['CRF System'],
+          capabilities: ['Project', 'Validation'],
+          desc: 'Defined SOPs and CRF documentation workflows enabling risk-based monitoring compliance.'
+        },
+        {
+          id: 48,
+          name: 'Client Partner Biostatistics',
+          sponsor: 'Allergan',
+          sponsorGroup: 'Allergan',
+          start: 2011,
+          end: 2013,
+          umbrella: 'Clinical Technology',
+          role: 'Client Partner',
+          budget: null,
+          tech: ['Biostatistics Systems'],
+          capabilities: ['Strategy', 'Management'],
+          desc: 'Served as dedicated technology partner to Biostatistics leadership supporting statistical computing and submission tooling.'
+        },
+        {
+          id: 49,
+          name: 'Risk Based Site Supply Monitoring',
+          sponsor: 'Allergan',
+          sponsorGroup: 'Allergan',
+          start: 2011,
+          end: 2013,
+          umbrella: 'Supply Chain',
+          role: 'Project Manager',
+          budget: null,
+          tech: ['Clinapps'],
+          capabilities: ['Project', 'Validation'],
+          desc: 'Implemented risk-based monitoring controls for clinical site drug supply inventory using Clinapps.'
+        },
+        {
+          id: 50,
+          name: 'Site Supply Management System',
+          sponsor: 'Allergan',
+          sponsorGroup: 'Allergan',
+          start: 2010,
+          end: 2012,
+          umbrella: 'Supply Chain',
+          role: 'Project Lead',
+          budget: null,
+          tech: ['Clinapps'],
+          capabilities: ['Project', 'Validation'],
+          desc: 'Delivered validated site-level clinical supply management system supporting global study execution.'
+        },
+        {
+          id: 51,
+          name: 'M&A Inamed Acquisition Integration',
+          sponsor: 'Allergan',
+          sponsorGroup: 'Allergan',
+          start: 2006,
+          end: 2008,
+          umbrella: 'Enterprise',
+          role: 'Business Consultant',
+          budget: null,
+          tech: ['Documentum'],
+          capabilities: ['Project', 'Validation'],
+          desc: 'Migrated and consolidated regulated R&D and medical device documentation following Allergan’s acquisition of Inamed.'
+        },
+        {
+          id: 52,
+          name: 'CDISC Standardization',
+          sponsor: 'Allergan',
+          sponsorGroup: 'Allergan',
+          start: 2009,
+          end: 2011,
+          umbrella: 'Clinical Technology',
+          role: 'Project Lead',
+          budget: null,
+          tech: ['CDISC / SDTM'],
+          capabilities: ['Strategy', 'Project', 'Validation'],
+          desc: 'Guided adoption of CDISC clinical data standards across study design and electronic data capture templates.'
+        },
+        {
+          id: 53,
+          name: 'Study Startup Systems Acceleration',
+          sponsor: 'Allergan',
+          sponsorGroup: 'Allergan',
+          start: 2011,
+          end: 2014,
+          umbrella: 'Clinical Technology',
+          role: 'Portfolio & Program Lead',
+          budget: '$500K+/Protocol Saved',
+          tech: ['EDC', 'RTSM', 'ePRO'],
+          capabilities: ['Strategy', 'Portfolio', 'Program', 'Validation', 'Management'],
+          desc: 'Overhauled core clinical systems model—accelerating First Patient Screened (FPS) by 12 weeks across 30+ studies and saving $500K+ per protocol.'
+        },
+        {
+          id: 54,
+          name: 'Standard Configured CTMS',
+          sponsor: 'Allergan',
+          sponsorGroup: 'Allergan',
+          start: 2008,
+          end: 2011,
+          umbrella: 'Clinical Technology',
+          role: 'Business Partner / Product Mgr',
+          budget: null,
+          tech: ['Parexel CTMS'],
+          capabilities: ['Program', 'Project', 'Validation'],
+          desc: 'Served as business partner and product manager for Allergan’s standardized enterprise CTMS deployment.'
+        },
+        {
+          id: 55,
+          name: 'Standard Configured ePRO',
+          sponsor: 'Allergan',
+          sponsorGroup: 'Allergan',
+          start: 2009,
+          end: 2012,
+          umbrella: 'Clinical Technology',
+          role: 'Strategic Product Manager',
+          budget: null,
+          tech: ['CRF Health ePRO'],
+          capabilities: ['Strategy', 'Program', 'Validation'],
+          desc: 'Led strategic product management and validated template standardization for global ePRO patient-reported outcomes.'
+        },
+        {
+          id: 56,
+          name: 'Standard Configured IVR / IWR',
+          sponsor: 'Allergan',
+          sponsorGroup: 'Allergan',
+          start: 2008,
+          end: 2011,
+          umbrella: 'Clinical Technology',
+          role: 'Program Lead',
+          budget: null,
+          tech: ['Perceptive IVR/IWR'],
+          capabilities: ['Program', 'Project', 'Validation'],
+          desc: 'Standardized interactive voice/web response randomization and drug supply configurations across clinical trials.'
+        },
+        {
+          id: 57,
+          name: 'Randomization System Modernization',
+          sponsor: 'Allergan',
+          sponsorGroup: 'Allergan',
+          start: 2007,
+          end: 2009,
+          umbrella: 'Clinical Technology',
+          role: 'Sr. Business Consultant',
+          budget: null,
+          tech: ['RTSM / IVR'],
+          capabilities: ['Project', 'Validation'],
+          desc: 'Modernized legacy clinical trial randomization tooling to improve study blinding integrity and site usability.'
+        },
+        {
+          id: 58,
+          name: 'Custom Study IVR',
+          sponsor: 'Allergan',
+          sponsorGroup: 'Allergan',
+          start: 2005,
+          end: 2007,
+          umbrella: 'Clinical Technology',
+          role: 'Business Consultant',
+          budget: null,
+          tech: ['Custom IVR'],
+          capabilities: ['Project', 'Validation'],
+          desc: 'Delivered requirements, testing, and GxP validation for study-specific interactive voice response systems.'
+        },
+
+        // --- OTHER SPONSORS (3) ---
+        {
+          id: 59,
+          name: 'DMS Deployment',
+          sponsor: 'Cardinal Health',
+          sponsorGroup: 'Other',
+          start: 2011,
+          end: 2012,
+          umbrella: 'Enterprise',
+          role: 'Managing Consultant',
+          budget: null,
+          tech: ['Document Management'],
+          capabilities: ['Project', 'Validation'],
+          desc: 'Led validated enterprise document management system deployment supporting healthcare distribution compliance.'
+        },
+        {
+          id: 60,
+          name: 'DMS Migration',
+          sponsor: 'Puma',
+          sponsorGroup: 'Other',
+          start: 2010,
+          end: 2011,
+          umbrella: 'Enterprise',
+          role: 'Managing Consultant',
+          budget: null,
+          tech: ['Document Management'],
+          capabilities: ['Project'],
+          desc: 'Directed enterprise content and document management platform migration with minimal business disruption.'
+        },
+        {
+          id: 61,
+          name: 'Medical Device Tracking System',
+          sponsor: 'Johnson & Johnson',
+          sponsorGroup: 'Other',
+          start: 2009,
+          end: 2010,
+          umbrella: 'Medical Device Technology',
+          role: 'Program & Validation Lead',
+          budget: null,
+          tech: ['Custom Software', 'CSV'],
+          capabilities: ['Program', 'Project', 'Validation', 'Management'],
+          desc: 'Managed requirements, custom software development, validation testing, and rollout of J&J’s end-to-end patient/device tracking system.'
+        }
+      ];
+
+      // State
+      let showAll = false;
+      const INITIAL_LIMIT = 12;
+
+      // DOM Elements
+      const filterSponsor = document.getElementById('filter-sponsor');
+      const filterUmbrella = document.getElementById('filter-umbrella');
+      const filterCapability = document.getElementById('filter-capability');
+      const searchInput = document.getElementById('search-input');
+      const resetBtn = document.getElementById('reset-filters-btn');
+      const liveCountBadge = document.getElementById('live-count-badge');
+      const gridEl = document.getElementById('initiatives-grid');
+      const emptyStateEl = document.getElementById('empty-state');
+      const paginationWrap = document.getElementById('pagination-wrap');
+      const toggleShowAllBtn = document.getElementById('toggle-show-all-btn');
+
+      // Chart Instances
+      let timelineChart = null;
+      let umbrellaChart = null;
+      let capabilityChart = null;
+
+      // Chart.js Global Typography
+      Chart.defaults.font.family = "'Inter', system-ui, sans-serif";
+      Chart.defaults.color = '#52525B';
+
+      /**
+       * Filters the 61 initiatives based on dropdowns and search query.
+       */
+      function getFilteredInitiatives() {
+        const sponsorVal = filterSponsor.value;
+        const umbrellaVal = filterUmbrella.value;
+        const capVal = filterCapability.value;
+        const query = searchInput.value.trim().toLowerCase();
+
+        return INITIATIVES.filter((item) => {
+          if (sponsorVal !== 'All' && item.sponsorGroup !== sponsorVal) return false;
+          if (umbrellaVal !== 'All' && item.umbrella !== umbrellaVal) return false;
+          if (capVal !== 'All' && !item.capabilities.includes(capVal)) return false;
+
+          if (query) {
+            const haystack = [
+              item.name,
+              item.sponsor,
+              item.umbrella,
+              item.role,
+              item.desc,
+              item.budget || '',
+              ...item.tech,
+              ...item.capabilities
+            ].join(' ').toLowerCase();
+            if (!haystack.includes(query)) return false;
+          }
+          return true;
+        });
+      }
+
+      /**
+       * Updates or initializes all 3 Chart.js visualizations.
+       */
+      function renderCharts(filtered) {
+        // 1. Career Timeline (2005–2025)
+        const years = [];
+        for (let y = 2005; y <= 2025; y++) years.push(y);
+
+        const yearCounts = years.map((year) =>
+          filtered.filter((item) => year >= item.start && year <= item.end).length
+        );
+
+        if (timelineChart) {
+          timelineChart.data.datasets[0].data = yearCounts;
+          timelineChart.update();
+        } else {
+          const ctx1 = document.getElementById('timelineChart').getContext('2d');
+          timelineChart = new Chart(ctx1, {
+            type: 'bar',
+            data: {
+              labels: years,
+              datasets: [{
+                label: 'Active Initiatives',
+                data: yearCounts,
+                backgroundColor: '#065F46',
+                hoverBackgroundColor: '#1E40AF',
+                borderRadius: 5,
+                maxBarThickness: 28
+              }]
+            },
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              plugins: {
+                legend: { display: false },
+                tooltip: {
+                  backgroundColor: '#18181B',
+                  padding: 10,
+                  cornerRadius: 8
+                }
+              },
+              scales: {
+                x: {
+                  grid: { display: false },
+                  ticks: { font: { family: "'JetBrains Mono', monospace", size: 11 } }
+                },
+                y: {
+                  beginAtZero: true,
+                  ticks: { stepSize: 2, precision: 0 },
+                  grid: { color: '#F4F4F5' }
+                }
+              }
+            }
+          });
+        }
+
+        // 2. Domain & Functional Footprint (Horizontal Bar)
+        const umbrellas = [
+          'Clinical Technology',
+          'Enterprise',
+          'Supply Chain',
+          'Finance',
+          'Strategy',
+          'Commercial',
+          'IT',
+          'Operations',
+          'Medical Device Technology'
+        ];
+        const umbrellaCounts = umbrellas.map((u) =>
+          filtered.filter((item) => item.umbrella === u).length
+        );
+
+        if (umbrellaChart) {
+          umbrellaChart.data.datasets[0].data = umbrellaCounts;
+          umbrellaChart.update();
+        } else {
+          const ctx2 = document.getElementById('umbrellaChart').getContext('2d');
+          umbrellaChart = new Chart(ctx2, {
+            type: 'bar',
+            data: {
+              labels: umbrellas,
+              datasets: [{
+                label: 'Initiatives',
+                data: umbrellaCounts,
+                backgroundColor: '#1E40AF',
+                hoverBackgroundColor: '#065F46',
+                borderRadius: 5,
+                barThickness: 18
+              }]
+            },
+            options: {
+              indexAxis: 'y',
+              responsive: true,
+              maintainAspectRatio: false,
+              plugins: {
+                legend: { display: false },
+                tooltip: {
+                  backgroundColor: '#18181B',
+                  padding: 10,
+                  cornerRadius: 8
+                }
+              },
+              scales: {
+                x: {
+                  beginAtZero: true,
+                  ticks: { precision: 0 },
+                  grid: { color: '#F4F4F5' }
+                },
+                y: {
+                  grid: { display: false },
+                  ticks: { font: { size: 11, weight: '500' } }
+                }
+              }
+            }
+          });
+        }
+
+        // 3. Leadership & Delivery Capabilities (Radar)
+        const capLabels = ['Management', 'Strategy', 'Validation', 'Project', 'Portfolio', 'Program'];
+        const capDisplayLabels = ['Management', 'Strategy', 'Validation (GxP)', 'Project', 'Portfolio', 'Program'];
+        const capCounts = capLabels.map((c) =>
+          filtered.filter((item) => item.capabilities.includes(c)).length
+        );
+
+        if (capabilityChart) {
+          capabilityChart.data.datasets[0].data = capCounts;
+          capabilityChart.update();
+        } else {
+          const ctx3 = document.getElementById('capabilityChart').getContext('2d');
+          capabilityChart = new Chart(ctx3, {
+            type: 'radar',
+            data: {
+              labels: capDisplayLabels,
+              datasets: [{
+                label: 'Initiative Involvement',
+                data: capCounts,
+                backgroundColor: 'rgba(6, 95, 70, 0.16)',
+                borderColor: '#065F46',
+                borderWidth: 2,
+                pointBackgroundColor: '#065F46',
+                pointBorderColor: '#FFFFFF',
+                pointRadius: 4
+              }]
+            },
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              plugins: {
+                legend: { display: false },
+                tooltip: {
+                  backgroundColor: '#18181B',
+                  padding: 10,
+                  cornerRadius: 8
+                }
+              },
+              scales: {
+                r: {
+                  beginAtZero: true,
+                  ticks: { display: false, stepSize: 10 },
+                  grid: { color: '#E4E4E7' },
+                  angleLines: { color: '#E4E4E7' },
+                  pointLabels: {
+                    font: { size: 11, weight: '600' },
+                    color: '#18181B'
+                  }
+                }
+              }
+            }
+          });
+        }
+      }
+
+      /**
+       * Renders the filtered initiative cards into the explorer grid.
+       */
+      function renderCards(filtered) {
+        liveCountBadge.textContent = `Showing ${filtered.length} of ${INITIATIVES.length} initiatives`;
+
+        if (filtered.length === 0) {
+          gridEl.innerHTML = '';
+          emptyStateEl.classList.remove('hidden');
+          paginationWrap.classList.add('hidden');
+          return;
+        }
+
+        emptyStateEl.classList.add('hidden');
+
+        const visibleItems = showAll ? filtered : filtered.slice(0, INITIAL_LIMIT);
+
+        gridEl.innerHTML = visibleItems.map((item) => {
+          const yearSpan = item.start === item.end ? `${item.start}` : `${item.start}–${item.end}`;
+
+          const budgetBadge = item.budget
+            ? `<span class="inline-flex items-center px-2.5 py-0.5 rounded-md font-mono text-[11px] font-semibold bg-emerald-soft text-emerald-deep border border-emerald-deep/20">${item.budget}</span>`
+            : '';
+
+          const techTags = item.tech
+            .map((t) => `<span class="px-2 py-0.5 rounded text-[11px] font-medium bg-alabaster text-slatecopy border border-hairline">${t}</span>`)
+            .join('');
+
+          const capPills = item.capabilities
+            .map((c) => `<span class="px-2 py-0.5 rounded-full text-[10px] font-semibold uppercase tracking-wide bg-cobalt-soft text-cobalt-slate">${c}</span>`)
+            .join('');
+
+          return `
+            <article class="bg-white rounded-2xl p-6 border border-hairline shadow-editorial hover:shadow-editorialHover transition-all flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span class="font-mono text-[11px] font-semibold text-charcoal bg-alabaster border border-hairline px-2.5 py-0.5 rounded-md">${item.sponsor}</span>
+                  <span class="font-mono text-xs text-slatecopy">${yearSpan}</span>
+                </div>
+
+                <h4 class="font-heading text-base font-bold text-charcoal leading-snug">${item.name}</h4>
+                <p class="mt-1 text-xs font-medium text-emerald-deep">${item.role} &bull; ${item.umbrella}</p>
+
+                ${budgetBadge ? `<div class="mt-3">${budgetBadge}</div>` : ''}
+
+                <p class="mt-3 text-sm text-slatecopy leading-relaxed">${item.desc}</p>
+              </div>
+
+              <div class="mt-5 pt-4 border-t border-hairline space-y-2.5">
+                <div class="flex flex-wrap gap-1.5">${techTags}</div>
+                <div class="flex flex-wrap gap-1.5">${capPills}</div>
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        // Pagination button visibility
+        if (filtered.length > INITIAL_LIMIT) {
+          paginationWrap.classList.remove('hidden');
+          toggleShowAllBtn.textContent = showAll
+            ? `Show Fewer (12 of ${filtered.length})`
+            : `Show All ${filtered.length} Initiatives`;
+        } else {
+          paginationWrap.classList.add('hidden');
+        }
+      }
+
+      /**
+       * Master update function triggered on any filter/search interaction.
+       */
+      function updateDashboard() {
+        const filtered = getFilteredInitiatives();
+        renderCharts(filtered);
+        renderCards(filtered);
+      }
+
+      // Event Listeners
+      filterSponsor.addEventListener('change', () => { showAll = false; updateDashboard(); });
+      filterUmbrella.addEventListener('change', () => { showAll = false; updateDashboard(); });
+      filterCapability.addEventListener('change', () => { showAll = false; updateDashboard(); });
+      searchInput.addEventListener('input', () => { showAll = false; updateDashboard(); });
+
+      resetBtn.addEventListener('click', () => {
+        filterSponsor.value = 'All';
+        filterUmbrella.value = 'All';
+        filterCapability.value = 'All';
+        searchInput.value = '';
+        showAll = false;
+        updateDashboard();
+      });
+
+      toggleShowAllBtn.addEventListener('click', () => {
+        showAll = !showAll;
+        renderCards(getFilteredInitiatives());
+      });
+
+      // Mobile Navigation Toggle
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('icon-open');
+      const iconClose = document.getElementById('icon-close');
+
+      mobileBtn.addEventListener('click', () => {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden', !isHidden);
+        iconOpen.classList.toggle('hidden', isHidden);
+        iconClose.classList.toggle('hidden', !isHidden);
+        mobileBtn.setAttribute('aria-expanded', String(isHidden));
+      });
+
+      document.querySelectorAll('.mobile-link').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          iconOpen.classList.remove('hidden');
+          iconClose.classList.add('hidden');
+          mobileBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      // Initial Render
+      window.addEventListener('DOMContentLoaded', updateDashboard);
+    })();
+  </script>
+</body>
+</html>
